@@ -1,8 +1,8 @@
 class ClaudeSwitch < Formula
   desc "Switch the Claude desktop app and claude CLI between accounts with one keystroke"
   homepage "https://github.com/samirmehd1yev/claude-switch"
-  url "https://github.com/samirmehd1yev/claude-switch/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "487bc399992704e106528f5577440b0ffbb784ba704d0a7a3c1eb08867fb1042"
+  url "https://github.com/samirmehd1yev/claude-switch/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "e1c8688c013e4056e332702190e4bc70eb57cc94d1262bcf1a683d81eb0c2d09"
   license "MIT"
 
   depends_on :macos
